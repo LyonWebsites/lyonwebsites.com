@@ -53,6 +53,15 @@ p{margin:0}a{color:inherit}strong{font-weight:600}
 </svg>
 
 <style>
+.fall{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}
+.fall i{position:absolute;top:-70px;display:block;animation:drop linear infinite}
+.fall svg{display:block;width:100%;height:100%;fill:#3a9d4a;animation:sway ease-in-out infinite alternate}
+@keyframes drop{to{transform:translateY(calc(100vh + 140px)) rotate(var(--r))}}
+@keyframes sway{from{transform:translateX(-24px)}to{transform:translateX(24px)}}
+@media (prefers-reduced-motion:reduce){.fall{display:none}}
+</style>
+<div class="fall" id="fall" aria-hidden="true"></div>
+<style>
 .nav{position:sticky;top:0;z-index:20;background:rgba(6,9,7,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;font:700 20px "Playfair Display",Georgia,serif;letter-spacing:.06em}
@@ -95,7 +104,7 @@ p{margin:0}a{color:inherit}strong{font-weight:600}
   <svg class="scatter" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="currentColor">
     <use href="#sham" transform="translate(110 140) scale(1.6) rotate(-20)"/><use href="#sham" transform="translate(260 520) scale(1.1) rotate(30)"/><use href="#sham" transform="translate(80 760) scale(2) rotate(10)"/>
     <use href="#sham" transform="translate(1320 160) scale(1.8) rotate(25)"/><use href="#sham" transform="translate(1180 480) scale(1.2) rotate(-35)"/><use href="#sham" transform="translate(1360 780) scale(1.5) rotate(-10)"/>
-    <use href="#sham" transform="translate(420 90) scale(.9) rotate(50)"/><use href="#sham" transform="translate(1030 90) scale(.9) rotate(-50)"/>
+    <use href="#sham" transform="translate(420 90) scale(.9) rotate(50)"/><use href="#sham" transform="translate(1030 90) scale(.9) rotate(-50)"/><use href="#sham" transform="translate(560 40) scale(0.8) rotate(15)"/><use href="#sham" transform="translate(880 60) scale(1) rotate(-25)"/><use href="#sham" transform="translate(190 330) scale(1.3) rotate(40)"/><use href="#sham" transform="translate(1250 340) scale(1.1) rotate(-15)"/><use href="#sham" transform="translate(370 700) scale(1.4) rotate(-30)"/><use href="#sham" transform="translate(1060 700) scale(1.3) rotate(20)"/><use href="#sham" transform="translate(30 430) scale(1) rotate(5)"/><use href="#sham" transform="translate(1420 500) scale(0.9) rotate(-40)"/><use href="#sham" transform="translate(700 860) scale(1.2) rotate(10)"/><use href="#sham" transform="translate(560 300) scale(0.7) rotate(-20)"/><use href="#sham" transform="translate(900 330) scale(0.8) rotate(30)"/>
   </svg>
   <div class="wrap">
     <div class="crest" aria-hidden="true">
@@ -338,6 +347,11 @@ form.addEventListener('submit',e=>{
   out.innerHTML=`Thanks, ${esc(v('f-name'))}! Your email app should open with your request ready to send. If it doesn’t, email us at <strong>lyonwebsites4you@gmail.com</strong>.`;
   try{location.href=href}catch(err){}
 });
+
+const fall=document.getElementById('fall');
+const N=window.innerWidth<600?14:26;
+fall.innerHTML=Array.from({length:N},()=>{const sz=14+Math.random()*30,dur=11+Math.random()*16,sw=2.5+Math.random()*3;
+  return `<i style="left:${(Math.random()*100).toFixed(1)}%;width:${sz.toFixed(0)}px;height:${sz.toFixed(0)}px;opacity:${(.25+Math.random()*.45).toFixed(2)};--r:${Math.random()<.5?'-':''}${(180+Math.random()*360).toFixed(0)}deg;animation-duration:${dur.toFixed(1)}s;animation-delay:-${(Math.random()*dur).toFixed(1)}s"><svg viewBox="-24 -24 48 48" style="animation-duration:${sw.toFixed(1)}s"><use href="#sham"/></svg></i>`}).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
