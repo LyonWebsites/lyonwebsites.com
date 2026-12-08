@@ -174,6 +174,7 @@ p{margin:0}a{color:inherit}strong{font-weight:600}
 
 <style>
 .plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:48px;align-items:stretch}
+.qlink{align-self:center;font-size:15px;color:var(--mute);text-decoration:underline;text-underline-offset:3px;margin-top:-6px}.qlink:hover{color:var(--lime)}
 .plan{position:relative;border:1px solid var(--line);border-radius:24px;padding:34px 30px;display:flex;flex-direction:column;gap:16px;background:var(--panel);text-align:left}
 .plan.hot{background:linear-gradient(160deg,#1f5a28,#0f2a14 70%);border:1px solid var(--gold);box-shadow:0 30px 60px -25px rgba(58,157,74,.55)}
 .plan.hot .pm,.plan.hot li{color:#d8eadb}
@@ -198,7 +199,7 @@ p{margin:0}a{color:inherit}strong{font-weight:600}
     <div class="plans" id="plans"></div>
     <div class="care">
       <p><strong>Website Care Plan — $49/month.</strong> Hosting, security updates, backups and up to 1 hour of edits each month (new photos, hours, prices, menus). Optional, cancel anytime.</p>
-      <a class="btn o" href="#contact">Ask about care</a>
+      <a class="btn o" href="https://buy.stripe.com/3cIfZggr8a9m2H88TC9R603" rel="noopener">Start the Care Plan</a>
     </div>
   </div>
 </section>
@@ -316,11 +317,11 @@ const svc=[
 document.getElementById('svcList').innerHTML=svc.map(([t,d])=>`<div class="item"><svg class="s" viewBox="-24 -24 48 48"><use href="#sham"/></svg><div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 
 const plans=[
-  {n:'Starter',p:'$399',d:'A sharp one-page site to get you found and get the phone ringing.',f:['One-page website','Mobile-friendly design','Click-to-call and map','Contact form','Basic Google setup','Live in about 5 days'],cta:'Start with Starter'},
-  {n:'Business',p:'$750',hot:1,d:'The full package for most small businesses ready to look professional.',f:['Up to 5 pages','Custom design and branding','Copywriting help on every page','Google Business Profile setup','Reviews and social links','Live in about 7–10 days'],cta:'Choose Business'},
-  {n:'Growth',p:'$1,250',d:'For businesses that want bookings, more pages and more leads.',f:['Up to 10 pages','Online booking or quote requests','Photo gallery or menu','Local SEO for your service area','Visitor analytics','Priority support'],cta:'Go for Growth'}
+  {n:'Starter',p:'$399',d:'A sharp one-page site to get you found and get the phone ringing.',f:['One-page website','Mobile-friendly design','Click-to-call and map','Contact form','Basic Google setup','Live in about 5 days'],cta:'Start with Starter',u:'https://buy.stripe.com/dRmdR8ej0ftG4Pgb1K9R600'},
+  {n:'Business',p:'$750',hot:1,d:'The full package for most small businesses ready to look professional.',f:['Up to 5 pages','Custom design and branding','Copywriting help on every page','Google Business Profile setup','Reviews and social links','Live in about 7–10 days'],cta:'Choose Business',u:'https://buy.stripe.com/cNicN4deWa9m95wedW9R601'},
+  {n:'Growth',p:'$1,250',d:'For businesses that want bookings, more pages and more leads.',f:['Up to 10 pages','Online booking or quote requests','Photo gallery or menu','Local SEO for your service area','Visitor analytics','Priority support'],cta:'Go for Growth',u:'https://buy.stripe.com/00w28q1wegxKgxYc5O9R602'}
 ];
-document.getElementById('plans').innerHTML=plans.map(x=>`<div class="plan${x.hot?' hot':''}">${x.hot?'<span class="tag">Most popular</span>':''}<h3>${x.n}</h3><div class="price">${x.p}<small>one-time</small></div><p class="pm">${x.d}</p><ul>${x.f.map(i=>`<li>${sh}${i}</li>`).join('')}</ul><a class="btn ${x.hot?'g':'o'}" href="#contact" data-plan="${x.n}">${x.cta}</a></div>`).join('');
+document.getElementById('plans').innerHTML=plans.map(x=>`<div class="plan${x.hot?' hot':''}">${x.hot?'<span class="tag">Most popular</span>':''}<h3>${x.n}</h3><div class="price">${x.p}<small>one-time</small></div><p class="pm">${x.d}</p><ul>${x.f.map(i=>`<li>${sh}${i}</li>`).join('')}</ul><a class="btn ${x.hot?'g':'o'}" href="${x.u}" rel="noopener">${x.cta}</a><a class="qlink" href="#contact" data-plan="${x.n}">Questions first? Get a free quote</a></div>`).join('');
 
 const steps=[
   ['Day 1','Free consult','A quick call or message about your business, your customers and what you want the site to do.'],
@@ -336,6 +337,7 @@ const faq=[
   ['What do I need to provide?','Your logo if you have one, a few photos of your work or shop, and the basics: hours, services, location. No photos or logo? We can help with that too.'],
   ['How long does it take?','Most sites launch in about one to two weeks, depending on the package and how quickly we get your feedback.'],
   ['Are there monthly fees?','Only if you want the optional Care Plan for hosting, updates and edits. Otherwise you pay the one-time build price plus your domain renewal (usually around $15 a year).'],
+  ['How do I pay?','Securely online by card through Stripe. Pick a package and check out in a minute, or get a free quote first and we’ll send you an invoice you can pay online.'],
   ['Can you redo my existing website?','Absolutely. We’ll keep what works, fix what doesn’t, and move everything to a faster, modern design.']
 ];
 document.getElementById('faqList').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
