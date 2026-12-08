@@ -266,7 +266,7 @@ form .btn{justify-self:start}
       <h2>Let's get your business <span class="it">online.</span></h2>
       <p class="lead">Tell us a little about your business and we'll reply within one business day with a free quote and a clear plan. No pressure, no obligation.</p>
       <div class="reach">
-        <span>Email: <a href="mailto:hello@lyonwebsites.com">hello@lyonwebsites.com</a></span>
+        <span>Email: <a href="mailto:lyonwebsites4you@gmail.com">lyonwebsites4you@gmail.com</a></span>
         <span style="color:var(--mute)">Serving small businesses everywhere, remote-friendly.</span>
       </div>
       <svg class="mini" viewBox="-60 -30 120 60" fill="#1fc46e" aria-hidden="true"><use href="#sham" transform="translate(-38 4) rotate(-20) scale(.9)" opacity=".5"/><use href="#sham" transform="translate(0 0) scale(1.2)"/><use href="#sham" transform="translate(38 4) rotate(20) scale(.9)" opacity=".5"/></svg>
@@ -353,9 +353,9 @@ form.addEventListener('submit',e=>{
   const v=id=>document.getElementById(id).value.trim();
   if(!v('f-name')||!v('f-biz')||!/^\S+@\S+\.\S+$/.test(v('f-email'))){out.className='msg on';out.textContent='Please add your name, business name and a valid email so we can reply.';return}
   const body=`Name: ${v('f-name')}\nBusiness: ${v('f-biz')}\nEmail: ${v('f-email')}\nPhone: ${v('f-phone')}\nNeed: ${v('f-need')}\nPackage: ${v('f-plan')}\n\n${v('f-msg')}`;
-  const href='mailto:hello@lyonwebsites.com?subject='+encodeURIComponent('Website quote request: '+v('f-biz'))+'&body='+encodeURIComponent(body);
+  const href='mailto:lyonwebsites4you@gmail.com?subject='+encodeURIComponent('Website quote request: '+v('f-biz'))+'&body='+encodeURIComponent(body);
   out.className='msg on';
-  out.innerHTML=`Thanks, ${esc(v('f-name'))}! Your email app should open with your request ready to send. If it doesn’t, email us at <strong>hello@lyonwebsites.com</strong>.`;
+  out.innerHTML=`Thanks, ${esc(v('f-name'))}! Your email app should open with your request ready to send. If it doesn’t, email us at <strong>lyonwebsites4you@gmail.com</strong>.`;
   try{location.href=href}catch(err){}
 });
 document.getElementById('yr').textContent=new Date().getFullYear();
