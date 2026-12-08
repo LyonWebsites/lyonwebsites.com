@@ -268,7 +268,7 @@ form .btn{justify-self:start}
       </div>
       <svg class="mini" viewBox="-60 -30 120 60" fill="#3a9d4a" aria-hidden="true"><use href="#sham" transform="translate(-38 4) rotate(-20) scale(.9)" opacity=".5"/><use href="#sham" transform="translate(0 0) scale(1.2)"/><use href="#sham" transform="translate(38 4) rotate(20) scale(.9)" opacity=".5"/></svg>
     </div>
-    <form id="qform" novalidate><input id="f-hp" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <form id="qform" novalidate><input id="f-hp" name="botcheck" type="checkbox" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <div class="row">
         <label>Your name<input id="f-name" name="name" autocomplete="name" required></label>
         <label>Business name<input id="f-biz" name="business" autocomplete="organization" required></label>
@@ -351,12 +351,12 @@ form.addEventListener('submit',async e=>{
   const v=id=>document.getElementById(id).value.trim();
   if(!v('f-name')||!v('f-biz')||!/^\S+@\S+\.\S+$/.test(v('f-email'))){out.className='msg on';out.textContent='Please add your name, business name and a valid email so we can reply.';return}
   const btn=form.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
-  const data={name:v('f-name'),business:v('f-biz'),email:v('f-email'),phone:v('f-phone'),need:v('f-need'),package:v('f-plan'),message:v('f-msg'),
-    _subject:'Website quote request: '+v('f-biz'),_replyto:v('f-email'),_template:'table',_captcha:'false',_honey:document.getElementById('f-hp').value};
+  const data={access_key:'10a4cb05-04c9-46c8-9083-c32140ce6cd4',subject:'Website quote request: '+v('f-biz'),from_name:'Lyon Websites site form',replyto:v('f-email'),
+    name:v('f-name'),business:v('f-biz'),email:v('f-email'),phone:v('f-phone'),need:v('f-need'),package:v('f-plan'),message:v('f-msg'),botcheck:document.getElementById('f-hp').checked};
   try{
-    const r=await fetch('https://formsubmit.co/ajax/lyonwebsites4you@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
+    const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)});
     const j=await r.json().catch(()=>({}));
-    if(!r.ok||String(j.success)!=='true')throw new Error(j.message||'send failed');
+    if(!r.ok||j.success!==true)throw new Error(j.message||'send failed');
     out.className='msg on';out.innerHTML=`Thanks, ${esc(v('f-name'))}! Your request is in. We'll reply to <strong>${esc(v('f-email'))}</strong> shortly, usually the same day.`;
     form.reset();
   }catch(err){
