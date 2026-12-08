@@ -320,9 +320,9 @@ const svc=[
 document.getElementById('svcList').innerHTML=svc.map(([t,d])=>`<div class="item"><svg class="s" viewBox="-24 -24 48 48"><use href="#sham"/></svg><div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
 
 const plans=[
-  {n:'Starter',p:'$499',d:'A sharp one-page site to get you found and get the phone ringing.',f:['One-page website','Mobile-friendly design','Click-to-call and map','Contact form','Basic Google setup','Live in about 5 days'],cta:'Start with Starter'},
-  {n:'Business',p:'$999',hot:1,d:'The full package for most small businesses ready to look professional.',f:['Up to 5 pages','Custom design and branding','Copywriting help on every page','Google Business Profile setup','Reviews and social links','Live in about 7–10 days'],cta:'Choose Business'},
-  {n:'Growth',p:'$1,799',d:'For businesses that want bookings, more pages and more leads.',f:['Up to 10 pages','Online booking or quote requests','Photo gallery or menu','Local SEO for your service area','Visitor analytics','Priority support'],cta:'Go for Growth'}
+  {n:'Starter',p:'$399',d:'A sharp one-page site to get you found and get the phone ringing.',f:['One-page website','Mobile-friendly design','Click-to-call and map','Contact form','Basic Google setup','Live in about 5 days'],cta:'Start with Starter'},
+  {n:'Business',p:'$750',hot:1,d:'The full package for most small businesses ready to look professional.',f:['Up to 5 pages','Custom design and branding','Copywriting help on every page','Google Business Profile setup','Reviews and social links','Live in about 7–10 days'],cta:'Choose Business'},
+  {n:'Growth',p:'$1,250',d:'For businesses that want bookings, more pages and more leads.',f:['Up to 10 pages','Online booking or quote requests','Photo gallery or menu','Local SEO for your service area','Visitor analytics','Priority support'],cta:'Go for Growth'}
 ];
 document.getElementById('plans').innerHTML=plans.map(x=>`<div class="plan${x.hot?' hot':''}">${x.hot?'<span class="tag">Most popular</span>':''}<h3>${x.n}</h3><div class="price">${x.p}<small>one-time</small></div><p class="pm">${x.d}</p><ul>${x.f.map(i=>`<li>${sh}${i}</li>`).join('')}</ul><a class="btn ${x.hot?'g':'o'}" href="#contact" data-plan="${x.n}">${x.cta}</a></div>`).join('');
 
