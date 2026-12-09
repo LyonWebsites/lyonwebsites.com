@@ -1,0 +1,31 @@
+{
+"name": "The Corndog Cook",
+"logo": "The <span>Corndog</span> Cook",
+"tagline": "Corndogs in Oklahoma City",
+"accent": "#e0a040",
+"phone": "(405) 650-6455",
+"address": "Oklahoma City, OK",
+"visit_title": "Find the trailers",
+"headline": "Hand-dipped corndogs, two trailers strong.",
+"sub": "Fair-style corndogs at campus, community and private events around Oklahoma City.",
+"cta": "Call to book",
+"rating": "",
+"svc_title": "What we do",
+"services": [
+[
+"Corndogs",
+"Hand-dipped, fair-style."
+],
+[
+"Events",
+"Two trailers for campus and community events."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

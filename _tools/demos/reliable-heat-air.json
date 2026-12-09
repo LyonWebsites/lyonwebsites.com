@@ -1,0 +1,35 @@
+{
+"name": "Reliable Heat and Air",
+"logo": "Reliable <span>Heat & Air</span>",
+"tagline": "HVAC in Oklahoma City",
+"accent": "#e05a4a",
+"phone": "(405) 420-6465",
+"address": "Oklahoma City, OK 73119",
+"visit_title": "Service area",
+"headline": "Heat and air you can rely on.",
+"sub": "AC and heating repair, new systems and duct cleaning for homes and businesses in Oklahoma City.",
+"cta": "Call for service",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"AC & heating repair",
+"Home and commercial units."
+],
+[
+"New systems",
+"New and replacement units installed."
+],
+[
+"Duct cleaning",
+"Ductwork cleaned and restored."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

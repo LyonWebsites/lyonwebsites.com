@@ -1,0 +1,39 @@
+{
+"name": "Cutie Pies Concession",
+"logo": "Cutie <span>Pies</span>",
+"tagline": "Sweet & savory pies in Moore",
+"accent": "#e05a7a",
+"phone": "(405) 204-0788",
+"address": "Moore, OK",
+"visit_title": "Find the truck",
+"headline": "Home of the champion watermelon pie.",
+"sub": "Family-owned since 2016. Sweet and savory pies, Frito pies and more at fairs and events across Oklahoma.",
+"cta": "Call to book",
+"rating": "",
+"svc_title": "Menu favorites",
+"services": [
+[
+"Watermelon pie",
+"The State Fair champion."
+],
+[
+"Cheesecake pies",
+"Strawberry and banana."
+],
+[
+"Chili Frito pie",
+"Homemade chili Frito pie."
+],
+[
+"Pulled pork & tacos",
+"Savory plates and kids' meals."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

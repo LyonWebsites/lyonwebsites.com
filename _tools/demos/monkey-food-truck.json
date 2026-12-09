@@ -1,0 +1,39 @@
+{
+"name": "Monkey Food Truck",
+"logo": "Monkey <span>Food Truck</span>",
+"tagline": "Vietnamese food truck in OKC",
+"accent": "#e0b04a",
+"phone": "(405) 968-6868",
+"address": "Oklahoma City, OK",
+"visit_title": "Find the truck",
+"headline": "Banh mi, fried rice and Monkey Wings.",
+"sub": "Vietnamese street food around Oklahoma City. Book the truck for your next event.",
+"cta": "Call to book",
+"rating": "4.5 on Best Food Trucks",
+"svc_title": "Menu favorites",
+"services": [
+[
+"Banh Mi",
+"Vietnamese sandwich on a baguette."
+],
+[
+"Vietnamese Fried Rice",
+"House fried rice plate."
+],
+[
+"Monkey Wings",
+"Signature chicken wings."
+],
+[
+"Special Combo",
+"A plate of the favorites."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": "Hot, fresh and on-time."
+}

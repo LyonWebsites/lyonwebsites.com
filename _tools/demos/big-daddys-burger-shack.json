@@ -1,0 +1,39 @@
+{
+"name": "Big Daddy's Burger Shack",
+"logo": "Big Daddy's <span>Burger Shack</span>",
+"tagline": "Onion burgers in Oklahoma City",
+"accent": "#e0603a",
+"phone": "(405) 664-7992",
+"address": "Oklahoma City, OK",
+"visit_title": "Find the truck",
+"headline": "Oklahoma onion burgers, coneys and more.",
+"sub": "Fried-onion burgers, coneys, hot links and Frito pies from the truck around Oklahoma City.",
+"cta": "Call to book",
+"rating": "",
+"svc_title": "Menu",
+"services": [
+[
+"Onion burgers",
+"Classic Oklahoma fried-onion burgers."
+],
+[
+"Coneys",
+"Chili-topped coney dogs."
+],
+[
+"Hot links",
+"Grilled hot link sausages."
+],
+[
+"Frito pies",
+"Chili Frito pies."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

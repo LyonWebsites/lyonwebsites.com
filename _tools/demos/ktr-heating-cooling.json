@@ -1,0 +1,38 @@
+{
+"name": "KTR Heating & Cooling",
+"logo": "KTR <span>Heating & Cooling</span>",
+"tagline": "HVAC in Oklahoma City",
+"accent": "#4aa3e0",
+"phone": "(405) 513-3768",
+"address": "4224 NE 16th Ter, Oklahoma City, OK 73121",
+"headline": "Heating and cooling, fixed right. Seven days a week.",
+"sub": "Repairs, replacements and new installs across the OKC metro, open every day from 7am to 7pm.",
+"cta": "Call for service",
+"rating": "4.9 from 123 Google reviews",
+"svc_title": "Services",
+"services": [
+[
+"HVAC repair",
+"Diagnoses and fixes heating and cooling units."
+],
+[
+"System replacement",
+"Swaps out old furnaces and AC units."
+],
+[
+"New construction",
+"Installs HVAC systems in new builds."
+],
+[
+"7-day service",
+"Open every day, 7am to 7pm."
+]
+],
+"hours": [
+[
+"Mon – Sun",
+"7:00 AM – 7:00 PM"
+]
+],
+"quote": "Fast, fair pricing, explained everything!!"
+}

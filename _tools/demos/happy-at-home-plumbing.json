@@ -1,0 +1,38 @@
+{
+"name": "Happy at Home Plumbing",
+"logo": "Happy at Home <span>Plumbing</span>",
+"tagline": "Plumbing in Edmond",
+"accent": "#3f8fe0",
+"phone": "(405) 201-2500",
+"address": "236 W 8th St, Edmond, OK 73003",
+"headline": "Plumbing that keeps you happy at home.",
+"sub": "Residential and commercial plumbing, leak repair and fixtures in Edmond and the OKC metro.",
+"cta": "Call for service",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"Residential plumbing",
+"Repairs and installs in homes."
+],
+[
+"Commercial plumbing",
+"Service for businesses."
+],
+[
+"Leaks & fixtures",
+"Leaks fixed, fixtures replaced."
+]
+],
+"hours": [
+[
+"Mon – Fri",
+"9:00 AM – 5:00 PM"
+],
+[
+"Sat – Sun",
+"Closed"
+]
+],
+"quote": ""
+}

@@ -1,0 +1,47 @@
+{
+"name": "Wallace Way Lawn Care",
+"logo": "Wallace Way <span>Lawn Care</span>",
+"tagline": "Lawn care in OKC & The Village",
+"accent": "#6cc24a",
+"phone": "(405) 430-6034",
+"address": "Oklahoma City, OK 73120",
+"visit_title": "Service area",
+"headline": "Lawn care, open six days a week.",
+"sub": "Mowing, landscaping and seasonal yard care in The Village and Oklahoma City.",
+"cta": "Call for a quote",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"Lawn mowing",
+"Residential lawn maintenance."
+],
+[
+"Landscaping",
+"Installs and cleanups."
+],
+[
+"Yard upkeep",
+"Seasonal yard care."
+]
+],
+"hours": [
+[
+"Mon – Thu",
+"7:00 AM – 7:00 PM"
+],
+[
+"Fri",
+"7:00 AM – 7:30 PM"
+],
+[
+"Sat",
+"6:00 AM – 5:30 PM"
+],
+[
+"Sun",
+"Closed"
+]
+],
+"quote": ""
+}

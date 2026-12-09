@@ -1,0 +1,39 @@
+{
+"name": "Oh Sugar Honey Iced Tea",
+"logo": "Oh <span>Sugar</span>",
+"tagline": "Southern desserts in OKC",
+"accent": "#e07ab0",
+"phone": "(405) 226-5493",
+"address": "Oklahoma City, OK",
+"visit_title": "Where to find us",
+"headline": "Southern desserts from family recipes.",
+"sub": "Seasonal pies, cobbler and cakes made from family recipe books, with pecans from the family's own trees.",
+"cta": "Call to order",
+"rating": "",
+"svc_title": "Seasonal favorites",
+"services": [
+[
+"Pecan pie & fudge",
+"Winter pies and fudge."
+],
+[
+"Peach cobbler",
+"Summer Southern-style cobbler."
+],
+[
+"Banana pudding",
+"Classic Southern banana pudding."
+],
+[
+"Hummingbird cake",
+"A fall family recipe."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

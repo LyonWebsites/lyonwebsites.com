@@ -1,0 +1,39 @@
+{
+"name": "Deep Roots Plumbing",
+"logo": "Deep Roots <span>Plumbing</span>",
+"tagline": "Plumbing in Oklahoma City",
+"accent": "#3fb6a8",
+"phone": "(405) 406-3600",
+"address": "Oklahoma City, OK",
+"visit_title": "Service area",
+"headline": "Plumbing done right the first time.",
+"sub": "Repairs, sewer and water lines, gas lines and repipes across Oklahoma City.",
+"cta": "Call Lance",
+"rating": "5.0 from HomeAdvisor reviews",
+"svc_title": "Services",
+"services": [
+[
+"Repairs & fixtures",
+"Faucets, fixtures and pipes fixed or replaced."
+],
+[
+"Sewer & water lines",
+"Service lines replaced."
+],
+[
+"Gas lines",
+"Gas piping installed and repaired."
+],
+[
+"Repipes & remodels",
+"Whole-house repipes and additions."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": "Lance did GREAT work! I'd definitely hire him again!"
+}

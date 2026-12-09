@@ -32,9 +32,9 @@ footer{{padding:34px 0;color:var(--m);font-size:14px;text-align:center}}
 <div class="w"><header><div class="logo">{cfg['logo']}</div><a class="btn" href="tel:{tel}">Call {e(cfg['phone'])}</a></header></div>
 <div class="hero"><div class="w"><h1>{e(cfg['headline'])}</h1><p>{e(cfg['sub'])}</p>
 <div class="cta"><a class="btn" href="tel:{tel}">{e(cfg['cta'])}</a><a class="btn o" href="{maps}">Get directions</a></div>
-<div class="stars">★★★★★ {e(cfg['rating'])}</div></div></div>
+{('<div class="stars">★★★★★ '+e(cfg['rating'])+'</div>') if cfg.get('rating') else ''}</div></div>
 <section><div class="w"><h2>{e(cfg['svc_title'])}</h2><div class="g">{svc}</div></div></section>
-<section><div class="w info"><div><h2>Visit us</h2><p>{e(cfg['address'])}</p><p style="margin:14px 0"><a class="btn o" href="{maps}">Open in Google Maps</a></p><blockquote>{e(cfg['quote'])}</blockquote></div>
+<section><div class="w info"><div><h2>{e(cfg.get('visit_title','Visit us'))}</h2><p>{e(cfg['address'])}</p><p style="margin:14px 0"><a class="btn o" href="{maps}">Open in Google Maps</a></p>{('<blockquote>'+e(cfg['quote'])+'</blockquote>') if cfg.get('quote') else ''}</div>
 <div><h2>Hours</h2><ul>{hrs}</ul></div></div></section>
 <footer>© 2026 {e(cfg['name'])} · {e(cfg['address'])} · <a href="tel:{tel}">{e(cfg['phone'])}</a></footer>
 <a class="btn call" href="tel:{tel}">📞 Call now</a>

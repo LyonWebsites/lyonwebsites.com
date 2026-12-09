@@ -1,0 +1,35 @@
+{
+"name": "Lalo's I Love My Taco Chop & Grill",
+"logo": "Lalo's <span>Taco Chop</span>",
+"tagline": "Chicago-style tacos in Yukon",
+"accent": "#e05a4a",
+"phone": "(405) 535-7532",
+"address": "Yukon, OK",
+"visit_title": "Find us",
+"headline": "Chicago-style tacos, delivered.",
+"sub": "Tacos and burritos delivered across Yukon and the OKC metro.",
+"cta": "Call to order",
+"rating": "",
+"svc_title": "Menu",
+"services": [
+[
+"Tacos",
+"Chicken or beef with cheese, lettuce, sour cream and salsa."
+],
+[
+"Burritos",
+"Beef or chicken."
+],
+[
+"Delivery",
+"Across Yukon and the OKC metro."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

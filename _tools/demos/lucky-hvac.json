@@ -1,0 +1,38 @@
+{
+"name": "Lucky HVAC",
+"logo": "Lucky <span>HVAC</span>",
+"tagline": "HVAC in Oklahoma City",
+"accent": "#4ac27a",
+"phone": "(405) 501-1318",
+"address": "2 SE 25th St, Oklahoma City, OK 73129",
+"headline": "Heating, cooling and ductwork, done right.",
+"sub": "Installs, retrofits, ductwork and commercial ventilation across Oklahoma City.",
+"cta": "Call for service",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"HVAC installation",
+"New heating and cooling systems."
+],
+[
+"Retrofits & remodels",
+"Existing systems upgraded."
+],
+[
+"Ductwork",
+"Ducts fabricated and installed."
+],
+[
+"Kitchen hoods & ventilation",
+"Commercial exhaust systems."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

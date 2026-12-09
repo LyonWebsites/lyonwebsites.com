@@ -1,0 +1,39 @@
+{
+"name": "Longwood Lawn Service",
+"logo": "Longwood <span>Lawn Service</span>",
+"tagline": "Lawn care in Oklahoma City",
+"accent": "#6cc24a",
+"phone": "(405) 210-2304",
+"address": "Oklahoma City, OK 73111",
+"visit_title": "Service area",
+"headline": "A cleaner yard, every visit.",
+"sub": "Mowing, trimming, hedge removal and landscaping in Oklahoma City since 2014.",
+"cta": "Call for a quote",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"Mowing",
+"Regular lawn cutting."
+],
+[
+"Trimming & edging",
+"Clean borders."
+],
+[
+"Bush & hedge removal",
+"Overgrowth cleared out."
+],
+[
+"Landscaping",
+"Flowers, grass and shrubs planted."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

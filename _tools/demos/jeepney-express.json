@@ -1,0 +1,39 @@
+{
+"name": "Jeepney Express",
+"logo": "Jeepney <span>Express</span>",
+"tagline": "Filipino food truck in OKC",
+"accent": "#e0c04a",
+"phone": "(702) 465-7790",
+"address": "Oklahoma City, OK",
+"visit_title": "Find the truck",
+"headline": "Filipino favorites, served from the truck.",
+"sub": "Veteran-owned since 2018. Lumpia, pancit and Spam musubi around OKC, plus catering for events.",
+"cta": "Call to book",
+"rating": "",
+"svc_title": "Menu & catering",
+"services": [
+[
+"Lumpia",
+"Golden fried Filipino spring rolls."
+],
+[
+"Pancit",
+"Savory stir-fried noodles."
+],
+[
+"Spam Musubi",
+"Grilled Spam over rice in nori."
+],
+[
+"Catering",
+"Lunches, private events and festivals."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": "The lumpia was awesome"
+}

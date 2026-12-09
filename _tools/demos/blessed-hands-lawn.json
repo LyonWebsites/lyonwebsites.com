@@ -1,0 +1,38 @@
+{
+"name": "Blessed Hands Lawn Care",
+"logo": "Blessed Hands <span>Lawn Care</span>",
+"tagline": "Lawn care in Oklahoma City",
+"accent": "#8bc24a",
+"phone": "(405) 339-2996",
+"address": "12920 Westpark Pl, Oklahoma City, OK 73142",
+"headline": "Lawns, trees and Christmas lights.",
+"sub": "Lawn care, landscaping, tree service and holiday lighting for Oklahoma City homes and businesses.",
+"cta": "Call for a quote",
+"rating": "",
+"svc_title": "Services",
+"services": [
+[
+"Lawn care",
+"Residential and small commercial mowing."
+],
+[
+"Landscaping",
+"Landscapes installed and maintained."
+],
+[
+"Tree services",
+"Trimming and removal."
+],
+[
+"Christmas lights",
+"Holiday lighting installed."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": ""
+}

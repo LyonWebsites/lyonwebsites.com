@@ -1,0 +1,39 @@
+{
+"name": "Plus 254 – A Taste of Africa",
+"logo": "Plus <span>254</span>",
+"tagline": "Kenyan & African food in OKC",
+"accent": "#e05a4a",
+"phone": "(405) 503-6424",
+"address": "Oklahoma City, OK",
+"visit_title": "Find the truck",
+"headline": "A taste of Kenya in Oklahoma City.",
+"sub": "Pilau, jollof, chapati and more from the truck, plus catering for events and corporate lunches.",
+"cta": "Call to book",
+"rating": "5.0 on Best Food Trucks",
+"svc_title": "Menu & catering",
+"services": [
+[
+"Pilau Plate",
+"Spiced basmati rice pilau."
+],
+[
+"Jollof Rice Plate",
+"Classic West African jollof."
+],
+[
+"Chapati Plate",
+"Flatbread with stews and coconut beans."
+],
+[
+"Event catering",
+"Events and corporate lunches."
+]
+],
+"hours": [
+[
+"Call for hours",
+""
+]
+],
+"quote": "Food is spectacular. Great service."
+}

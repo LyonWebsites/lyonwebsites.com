@@ -1,0 +1,42 @@
+{
+"name": "b's beauty & wellness",
+"logo": "b's <span>beauty & wellness</span>",
+"tagline": "Lashes, brows & facials in OKC",
+"accent": "#d9a0c0",
+"phone": "(405) 426-5910",
+"address": "9210 S Pennsylvania Ave, Oklahoma City, OK 73159",
+"headline": "Lashes, waxing and facials in South OKC.",
+"sub": "Lash extensions, lifts, waxing and facials by appointment on S Pennsylvania Ave.",
+"cta": "Call to book",
+"rating": "5.0 from 13 reviews",
+"svc_title": "Services",
+"services": [
+[
+"Lash extensions",
+"Full sets and fills."
+],
+[
+"Lash lift + tint",
+"Lift and tint."
+],
+[
+"Waxing",
+"Brows, lip, chin and more."
+],
+[
+"Facials",
+"Dermaplane, deluxe and microdermabrasion."
+]
+],
+"hours": [
+[
+"Mon – Fri",
+"10:00 AM – 4:00 PM"
+],
+[
+"Sat – Sun",
+"Closed"
+]
+],
+"quote": "Brooklynn was very professional and explained each step prior to my service."
+}
