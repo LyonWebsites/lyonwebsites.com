@@ -6,7 +6,7 @@ out=[]
 for p in P:
     demo=f"https://lyonwebsites.com/demo/{p['slug']}/"
     n=p['name']
-    t=(f"Hi there,\n\nI came across {n} and saw {p['hook']}, but I couldn't find a website for the business. "
+    t=(f"Hi there,\n\nI came across {n} and saw {p['hook']}, but I couldn't find a full website for the business. "
        f"So I built you a free demo to show what one could look like:\n\n{demo}\n\n"
        "I build websites for Oklahoma City small businesses: fixed prices starting at $399 (or $0 down at $99/month), "
        "built to look great on phones, and live in about a week. You can see the packages at https://lyonwebsites.com\n\n"
@@ -14,7 +14,7 @@ for p in P:
        "Thanks,\nWilliam\nLyon Websites\n(405) 540-6408 (call or text)"+FOOT_T)
     e=html.escape
     h=(f'<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5">Hi there,<br><br>'
-       f"I came across {e(n)} and saw {e(p['hook'])}, but I couldn't find a website for the business. "
+       f"I came across {e(n)} and saw {e(p['hook'])}, but I couldn't find a full website for the business. "
        f'So I built you a free demo to show what one could look like:<br><br><a href="{demo}"><b>See your demo website</b></a><br><a href="{demo}">{demo}</a><br><br>'
        'I build websites for Oklahoma City small businesses: fixed prices starting at $399 (or $0 down at $99/month), '
        'built to look great on phones, and live in about a week. You can see the packages at <a href="https://lyonwebsites.com">lyonwebsites.com</a>.<br><br>'
