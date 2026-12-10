@@ -17,6 +17,25 @@
 - Replies to Resend emails land in the Gmail inbox as new threads with subjects like
   "Re: A free demo website for <Business>". Replying to a prospect: use Resend too (links!).
 
+## Contact limits and opt-outs (added 2026-12-10 after audit)
+- **Max 2 emails per business, ever** (first email + one follow-up), counting Gmail AND Resend.
+  The 21 rows with status `max_contacts` in `_tools/prospects.csv` (Dec 8 Gmail batch) already got 2-4
+  emails: never cold-email or follow up with them again. Reply only if they write first.
+- Before any send, also check status in prospects.csv: skip `opted_out`, `max_contacts`, `bounced`.
+- Opt-outs: set status=opted_out, label the Gmail thread "Outreach Replies/Opted out", AND add the
+  address to Resend suppression (`add-suppression`) so no session can email it again.
+- Only ONE session may send a batch on a given day. Check Resend `list-emails` for today first.
+
+## Facebook messages
+- Facebook DMs are sent by Will by hand from his own Facebook account (no automation; Meta forbids
+  it). Claude drafts them in prospects.csv / project files and sets channel=facebook,
+  status=fb_message_drafted. Will marks status=fb_messaged after sending.
+- Demos for Facebook leads still live at `https://lyonwebsites.com/demo/<slug>/`.
+
+## Pricing source of truth
+- Prices in any outreach must match index.html: Starter $399, Business $750, Growth $1,250,
+  $0 down at $99/mo (12-month minimum), Care $49/mo, Care Plus $129/mo.
+
 ## Daily volume (owner's ramp, shared across ALL sessions)
 - Dec 9–11, 2026: max 20 new businesses/day. Dec 12–15: max 40/day.
   From Dec 16: may add +10/day per day only if Resend shows bounces < 3% and no spam
