@@ -26,6 +26,13 @@
   address to Resend suppression (`add-suppression`) so no session can email it again.
 - Only ONE session may send a batch on a given day. Check Resend `list-emails` for today first.
 
+## Website check before calling a lead "no website" (added 2026-12-10)
+Audit found 7 of 14 "no website" leads actually had live sites. A Google profile with no website
+field is NOT enough. Before status=no website, check ALL of: (1) search "<name>" + city and
+"<name>" + phone; (2) the listing's website field on YellowPages, Birdeye, LeadStal, BBB, Angi,
+GuildQuality; (3) obvious domains (<name>.com, <name><city>.com, <name><state>.com).
+Record what you checked in notes. A dead/expired domain = has_website=expired (good lead, say so).
+
 ## Facebook messages
 - Facebook DMs are sent by Will by hand from his own Facebook account (no automation; Meta forbids
   it). Claude drafts them in prospects.csv / project files and sets channel=facebook,
