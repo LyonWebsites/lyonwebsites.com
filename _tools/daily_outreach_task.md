@@ -8,7 +8,7 @@ FIRST: clone LyonWebsites/lyonwebsites.com (push access) and read CLAUDE.md. Fol
 QUOTA (new businesses/day, count via Resend list-emails): Dec 10–11 2026: 20. Dec 12–15: 40. From Dec 16: +10/day only if bounces < 3% and no spam complaints; max 90/day.
 
 1. Replies (last 26h; subjects "A free demo website for", "A website for", "The website link on your Facebook page", or Outreach/* labels): opt-outs → label "Outreach Replies/Opted out", status=opted_out in prospects.csv, add to Resend suppression, never email again. Interested → label "Outreach Replies/Interested", star, list for owner. Bounces → status=bounced.
-2. Research with 2–3 parallel subagents: OKC-metro businesses with no real website and a publicly listed email verified on a page actually seen. Exclude prospects.csv, Resend list-emails, opted out. ~25% extra candidates; drop shaky ones.
+2. Research with 2–3 parallel subagents: OKC-metro businesses with no real website (run the CLAUDE.md "Website check" list and record it in notes) and a publicly listed email verified on a page actually seen. Exclude prospects.csv, Resend list-emails, opted out. ~25% extra candidates; drop shaky ones.
 3. Demos: _tools/demos/<slug>.json → python3 _tools/demo.py ... demo/<slug>. Real facts only. Push; confirm the Pages deploy run succeeded.
 4. Email (text + HTML, clickable demo link), subject "A free demo website for <Business>", same copy as the Dec 9 batch (_tools/batch_emails.py), footer + List-Unsubscribe per CLAUDE.md. Check prices vs index.html.
 5. QA GATE: independent QA subagent checks links, deployed slugs, facts, wording, duplicates/opt-outs, pricing, footer, 390px render. Fix blockers; on a systemic problem send nothing and notify.
