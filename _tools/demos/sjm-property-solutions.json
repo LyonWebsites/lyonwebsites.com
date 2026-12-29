@@ -1,0 +1,43 @@
+{
+ "name": "SJM Property Solutions",
+ "logo": "SJM <span>Property Solutions</span>",
+ "tagline": "Flooring & repairs in Moore",
+ "accent": "#7a8ae0",
+ "phone": "(572) 239-8804",
+ "address": "Moore, OK",
+ "headline": "Flooring, roofing and repairs, all in one call.",
+ "sub": "Flooring, roofing, painting, drywall and remodeling around Moore and Oklahoma City.",
+ "cta": "Call for a free estimate",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Flooring",
+   "Wood, laminate and stone installed."
+  ],
+  [
+   "Roofing",
+   "Roof repairs and replacements."
+  ],
+  [
+   "Painting & drywall",
+   "Walls patched, finished and painted."
+  ],
+  [
+   "Remodeling & demolition",
+   "Rooms torn out and rebuilt."
+  ],
+  [
+   "Siding, windows & gutters",
+   "Exterior work handled."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

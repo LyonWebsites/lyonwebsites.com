@@ -1,0 +1,42 @@
+{
+ "name": "Blanchards Tree Service",
+ "logo": "Blanchards <span>Tree Service</span>",
+ "tagline": "Tree care in Oklahoma City",
+ "accent": "#5a9a4a",
+ "phone": "(405) 495-0092",
+ "address": "2616 Norman Ave, Oklahoma City, OK 73127",
+ "headline": "Tree care in Oklahoma City.",
+ "sub": "Tree service, arborist work, fertilizing and stump grinding in Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Tree service",
+   "Trimming and removal."
+  ],
+  [
+   "Arborist work",
+   "Care for healthy trees."
+  ],
+  [
+   "Fertilizing",
+   "Feeding trees and shrubs."
+  ],
+  [
+   "Stump removal",
+   "Stumps ground out."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sat",
+   "9:00 AM – 6:00 PM"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "quote": ""
+}

@@ -1,0 +1,43 @@
+{
+ "name": "OKC Home Ready",
+ "logo": "OKC <span>Home Ready</span>",
+ "tagline": "Remodeling in Moore & OKC",
+ "accent": "#4aa3e0",
+ "phone": "(405) 437-5843",
+ "address": "Moore, OK 73160",
+ "headline": "Homes and businesses, remodeled and ready.",
+ "sub": "Remodels, painting, fences, demolition and yard work across the OKC metro.",
+ "cta": "Call for an estimate",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Remodels",
+   "Home and business remodels."
+  ],
+  [
+   "Painting",
+   "Interior and exterior painting."
+  ],
+  [
+   "Fences",
+   "New fences built."
+  ],
+  [
+   "Demolition",
+   "Tear-outs before the rebuild."
+  ],
+  [
+   "Yard & tree work",
+   "Yard maintenance and tree work."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

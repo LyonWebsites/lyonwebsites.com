@@ -1,0 +1,44 @@
+{
+ "name": "Creative Design Remodeling",
+ "logo": "Creative Design <span>Remodeling</span>",
+ "tagline": "Remodeling near Oklahoma City",
+ "accent": "#c24a7a",
+ "phone": "(405) 306-3840",
+ "address": "Newalla, OK",
+ "headline": "Renovations and repairs, done with care.",
+ "sub": "Home renovation, remodeling, maintenance and property preservation around Oklahoma City.",
+ "cta": "Call for an estimate",
+ "rating": "4.4 from 10 Google reviews",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Home renovation",
+   "Rooms updated top to bottom."
+  ],
+  [
+   "Remodeling",
+   "Remodels, start to finish."
+  ],
+  [
+   "Residential maintenance",
+   "Repairs that keep a home in shape."
+  ],
+  [
+   "Property preservation",
+   "Vacant properties kept secure and maintained."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sat",
+   "7:00 AM – 10:00 PM"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area",
+ "nostars": true
+}

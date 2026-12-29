@@ -1,0 +1,35 @@
+{
+ "name": "The Chosen Juan",
+ "logo": "The Chosen <span>Juan</span>",
+ "tagline": "Mexican street food",
+ "accent": "#e0b04a",
+ "phone": "(405) 693-0599",
+ "address": "Oklahoma",
+ "headline": "Authentic Mexican street food.",
+ "sub": "Tacos and Mexican street food from The Chosen Juan trailer, at events around the metro.",
+ "cta": "Call to book",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Street tacos",
+   "Authentic and fresh."
+  ],
+  [
+   "Mexican street food",
+   "The classics, done right."
+  ],
+  [
+   "Events",
+   "Book the trailer for your event."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Clean Slate Power Washing",
+ "logo": "Clean Slate <span>Power Washing</span>",
+ "tagline": "Power washing in Norman",
+ "accent": "#4ab0e0",
+ "phone": "(405) 408-6000",
+ "address": "Norman, OK",
+ "headline": "A clean slate for every surface.",
+ "sub": "Mobile power washing, concrete cleaning and site clean-up from Norman.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Power washing",
+   "Exterior surfaces cleaned."
+  ],
+  [
+   "Concrete cleaning",
+   "Driveways and walks brightened."
+  ],
+  [
+   "Construction clean-up",
+   "Sites cleaned after the build."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

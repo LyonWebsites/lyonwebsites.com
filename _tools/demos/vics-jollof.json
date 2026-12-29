@@ -1,0 +1,35 @@
+{
+ "name": "Vic's Jollof",
+ "logo": "Vic's <span>Jollof</span>",
+ "tagline": "West African food in OKC",
+ "accent": "#e0804a",
+ "phone": "(405) 479-2572",
+ "address": "Oklahoma",
+ "headline": "West African jollof, served hot.",
+ "sub": "West African food and jollof rice from Vic's trailer, at events around the metro.",
+ "cta": "Call to book",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Jollof rice",
+   "The West African classic."
+  ],
+  [
+   "West African cuisine",
+   "Flavors from home."
+  ],
+  [
+   "Events",
+   "Trailer or tent service for your event."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

@@ -1,0 +1,43 @@
+{
+ "name": "D&K Interior and Exterior Renovations",
+ "logo": "D&K <span>Renovations</span>",
+ "tagline": "Renovations in Oklahoma City",
+ "accent": "#4ac2b0",
+ "phone": "(405) 209-2630",
+ "address": "Oklahoma City, OK 73162",
+ "headline": "Inside and out, renovated right.",
+ "sub": "Roofing, painting, drywall, flooring, siding, windows and gutters across Oklahoma City.",
+ "cta": "Call for an estimate",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Roofing",
+   "Roofs repaired and replaced."
+  ],
+  [
+   "Painting",
+   "Interior and exterior painting."
+  ],
+  [
+   "Drywall",
+   "Hung, patched and finished."
+  ],
+  [
+   "Flooring",
+   "New floors installed."
+  ],
+  [
+   "Siding, windows & gutters",
+   "The outside of the house, handled."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

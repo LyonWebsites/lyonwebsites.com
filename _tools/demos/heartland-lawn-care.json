@@ -1,0 +1,31 @@
+{
+ "name": "Heartland Lawn Care",
+ "logo": "Heartland <span>Lawn Care</span>",
+ "tagline": "Lawn care in south OKC",
+ "accent": "#4ac24a",
+ "phone": "(405) 365-9217",
+ "address": "Oklahoma City, OK 73159",
+ "headline": "Lawn care you can count on.",
+ "sub": "Lawn maintenance and gardening in south Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Lawn maintenance",
+   "Mowing and upkeep."
+  ],
+  [
+   "Gardening",
+   "Beds planted and kept up."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sat",
+   "7:00 AM – 5:00 PM"
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

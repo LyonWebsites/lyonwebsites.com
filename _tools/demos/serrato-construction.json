@@ -1,0 +1,42 @@
+{
+ "name": "Serrato Construction",
+ "logo": "Serrato <span>Construction</span>",
+ "tagline": "Concrete in Oklahoma City",
+ "accent": "#b08a4a",
+ "phone": "(405) 824-5878",
+ "address": "5129 Cinderella Dr, Oklahoma City, OK 73129",
+ "headline": "Concrete that looks as good as it holds up.",
+ "sub": "Driveways, slabs, patios and decorative stamped and stained concrete in Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Driveways & sidewalks",
+   "New concrete poured."
+  ],
+  [
+   "Slabs & foundations",
+   "Solid bases for any build."
+  ],
+  [
+   "Patios",
+   "Outdoor living space in concrete."
+  ],
+  [
+   "Stamped & stained concrete",
+   "Decorative finishes."
+  ],
+  [
+   "Tear-out & haul-away",
+   "Old concrete removed."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": ""
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Om Construction",
+ "logo": "Om <span>Construction</span>",
+ "tagline": "Fences & concrete in OKC",
+ "accent": "#6cc24a",
+ "phone": "(405) 402-8954",
+ "address": "Oklahoma City, OK 73127",
+ "headline": "Fences and concrete, built to last.",
+ "sub": "Wood fences, concrete patios, walks and steps, and landscaping in Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Wood fences",
+   "New wood fences installed."
+  ],
+  [
+   "Patios, walks & steps",
+   "Concrete poured for outdoor spaces."
+  ],
+  [
+   "Concrete work",
+   "Slabs and flatwork."
+  ],
+  [
+   "Landscaping",
+   "Yards cleaned up and planted."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

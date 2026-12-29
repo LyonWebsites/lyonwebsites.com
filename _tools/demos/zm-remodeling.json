@@ -1,0 +1,39 @@
+{
+ "name": "ZM Remodeling",
+ "logo": "ZM <span>Remodeling</span>",
+ "tagline": "Remodeling in Oklahoma City",
+ "accent": "#e07a4a",
+ "phone": "(405) 845-3179",
+ "address": "Oklahoma City, OK 73114",
+ "headline": "Painting, tile and remodels in Oklahoma City.",
+ "sub": "Remodeling and general construction jobs, with free 15-minute consultations.",
+ "cta": "Call for a consultation",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Painting",
+   "Interior and exterior painting."
+  ],
+  [
+   "Tile",
+   "Tile installed."
+  ],
+  [
+   "Remodeling",
+   "Rooms updated and rebuilt."
+  ],
+  [
+   "General construction",
+   "Jobs big and small."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

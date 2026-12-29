@@ -1,0 +1,42 @@
+{
+ "name": "JJ Gonzales Construction",
+ "logo": "JJ Gonzales <span>Construction</span>",
+ "tagline": "Concrete in Oklahoma City",
+ "accent": "#e0b04a",
+ "phone": "(405) 615-2314",
+ "address": "324 SW 11th St, Oklahoma City, OK 73109",
+ "headline": "Concrete for parking lots, driveways and more.",
+ "sub": "Commercial and residential concrete work from south Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Parking lots",
+   "Commercial lots poured and repaired."
+  ],
+  [
+   "Driveways",
+   "Residential driveways."
+  ],
+  [
+   "Sidewalks & ramps",
+   "Walks and accessible ramps."
+  ],
+  [
+   "Patios & slabs",
+   "Slabs for patios and buildings."
+  ],
+  [
+   "Concrete repairs",
+   "Cracked and broken concrete replaced."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": ""
+}

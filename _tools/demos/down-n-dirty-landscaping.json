@@ -1,0 +1,31 @@
+{
+ "name": "Down-N-Dirty Landscaping",
+ "logo": "Down-N-Dirty <span>Landscaping</span>",
+ "tagline": "Landscaping in Norman",
+ "accent": "#8ac24a",
+ "phone": "(405) 473-8920",
+ "address": "Norman, OK",
+ "headline": "Lawns and landscapes that look their best.",
+ "sub": "Lawn maintenance and landscaping in Norman.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Lawn maintenance",
+   "Mowing and upkeep."
+  ],
+  [
+   "Landscaping",
+   "Beds, plants and yard projects."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sat",
+   "8:00 AM – 7:00 PM"
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

@@ -1,0 +1,31 @@
+{
+ "name": "Wabi-Sabi Tea House",
+ "logo": "Wabi-Sabi <span>Tea House</span>",
+ "tagline": "Matcha & onigiri",
+ "accent": "#8ac27a",
+ "phone": "(405) 778-5575",
+ "address": "Oklahoma",
+ "headline": "Matcha and onigiri, made with care.",
+ "sub": "Japanese matcha tea and onigiri rice balls from the Wabi-Sabi trailer.",
+ "cta": "Call to book",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Matcha",
+   "Japanese matcha tea."
+  ],
+  [
+   "Onigiri",
+   "Hand-made rice balls."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

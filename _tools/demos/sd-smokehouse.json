@@ -1,0 +1,35 @@
+{
+ "name": "S&D Smokehouse",
+ "logo": "S&D <span>Smokehouse</span>",
+ "tagline": "BBQ & soul food",
+ "accent": "#c2604a",
+ "phone": "(405) 227-4691",
+ "address": "Oklahoma",
+ "headline": "BBQ and soul food, off the smoker.",
+ "sub": "BBQ, soul food and catering from the S&D Smokehouse trailer.",
+ "cta": "Call to order or book",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "BBQ",
+   "Smoked low and slow."
+  ],
+  [
+   "Soul food",
+   "Comfort food done right."
+  ],
+  [
+   "Catering",
+   "Bring the trailer to your event."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

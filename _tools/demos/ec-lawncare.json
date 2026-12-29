@@ -1,0 +1,38 @@
+{
+ "name": "EC LawnCare",
+ "logo": "EC <span>LawnCare</span>",
+ "tagline": "Lawn care in south OKC",
+ "accent": "#6cc24a",
+ "phone": "(405) 476-7367",
+ "address": "2416 SW 103rd St, Oklahoma City, OK 73159",
+ "headline": "A sharp lawn, every visit.",
+ "sub": "Mowing, edging, trimming and haul-off in south Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Mowing",
+   "Cut clean and even."
+  ],
+  [
+   "Edging",
+   "Crisp lines on walks and beds."
+  ],
+  [
+   "Trimming",
+   "Bushes and edges tidied."
+  ],
+  [
+   "Hauling off",
+   "Clippings and debris taken away."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": ""
+}

@@ -1,0 +1,42 @@
+{
+ "name": "L & R Tree Service",
+ "logo": "L & R <span>Tree Service</span>",
+ "tagline": "Tree service in Oklahoma City",
+ "accent": "#6cb04a",
+ "phone": "(405) 946-3369",
+ "address": "5101 NW 16th St, Oklahoma City, OK 73127",
+ "headline": "Tree trimming and removal since 1985.",
+ "sub": "Trimming, topping, removal, stump grinding and hedging across Oklahoma City.",
+ "cta": "Call for a free quote",
+ "rating": "5.0 from 40 HomeAdvisor reviews",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Tree trimming",
+   "Shaped and thinned."
+  ],
+  [
+   "Tree removal",
+   "Taken down safely."
+  ],
+  [
+   "Tree topping",
+   "Height brought down."
+  ],
+  [
+   "Stump grinding",
+   "Stumps ground out."
+  ],
+  [
+   "Hedging",
+   "Hedges trimmed neat."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ]
+ ],
+ "quote": ""
+}

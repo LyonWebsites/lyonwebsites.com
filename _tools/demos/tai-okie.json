@@ -1,0 +1,35 @@
+{
+ "name": "Tai-Okie",
+ "logo": "Tai-<span>Okie</span>",
+ "tagline": "Taiyaki & rolled ice cream",
+ "accent": "#e07ab0",
+ "phone": "(580) 399-0991",
+ "address": "Oklahoma City, OK",
+ "headline": "Taiyaki and hand-rolled ice cream.",
+ "sub": "Fish-shaped taiyaki with Nutella or cinnamon sugar, plus hand-rolled ice cream in flavors like s'mores and peach cobbler.",
+ "cta": "Call to book",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Taiyaki",
+   "With Nutella or cinnamon sugar."
+  ],
+  [
+   "Rolled ice cream",
+   "Hand-rolled to order."
+  ],
+  [
+   "Fun flavors",
+   "S'mores, banana cookie butter, peach cobbler."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Sandpiper Plumbing & Construction",
+ "logo": "Sandpiper <span>Plumbing</span>",
+ "tagline": "Plumbing in Del City",
+ "accent": "#3fb6a8",
+ "phone": "(405) 493-9165",
+ "address": "Del City, OK",
+ "headline": "Plumbing for new builds and service calls.",
+ "sub": "New installs, water meters, sewer lines and plumbing service from Del City.",
+ "cta": "Call for service",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "New plumbing installs",
+   "Plumbing for new construction."
+  ],
+  [
+   "Water meter setting",
+   "Meters set and connected."
+  ],
+  [
+   "Sewer installation",
+   "Sewer lines installed."
+  ],
+  [
+   "Plumbing service",
+   "Repairs and service calls."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

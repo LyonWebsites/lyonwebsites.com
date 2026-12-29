@@ -1,0 +1,42 @@
+{
+ "name": "DunRite Painting and Drywall",
+ "logo": "DunRite <span>Painting</span>",
+ "tagline": "Painting & drywall in Midwest City",
+ "accent": "#e04a5a",
+ "phone": "(405) 593-9603",
+ "address": "9713 Willow Wind Dr, Midwest City, OK 73130",
+ "headline": "Painting and drywall, dun right.",
+ "sub": "Interior and exterior painting, drywall, texture and stucco from Midwest City.",
+ "cta": "Call for an estimate",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Interior painting",
+   "Rooms painted clean and even."
+  ],
+  [
+   "Exterior painting & staining",
+   "Exterior surfaces painted and stained."
+  ],
+  [
+   "Drywall",
+   "Installed and repaired."
+  ],
+  [
+   "Texture & faux finishes",
+   "Walls with character."
+  ],
+  [
+   "Stucco & coatings",
+   "Exterior coatings applied."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Fri",
+   "8:00 AM – 5:00 PM"
+  ]
+ ],
+ "quote": ""
+}

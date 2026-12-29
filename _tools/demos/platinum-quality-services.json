@@ -1,0 +1,34 @@
+{
+ "name": "Platinum Quality Services",
+ "logo": "Platinum <span>Quality</span>",
+ "tagline": "Cleaning in Oklahoma City",
+ "accent": "#a0a8c0",
+ "phone": "(405) 213-5079",
+ "address": "9316 May Park Dr, Oklahoma City, OK 73159",
+ "headline": "Homes and offices, spotless.",
+ "sub": "Janitorial, carpet cleaning and maid services in Oklahoma City.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Janitorial services",
+   "Offices kept clean."
+  ],
+  [
+   "Carpet cleaning",
+   "For home or office."
+  ],
+  [
+   "Maid services",
+   "Homes cleaned top to bottom."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sun",
+   "Open 24 hours"
+  ]
+ ],
+ "quote": ""
+}

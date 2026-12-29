@@ -1,0 +1,31 @@
+{
+ "name": "Fattz Food Truck",
+ "logo": "Fattz <span>Food Truck</span>",
+ "tagline": "Blasian food truck in OKC",
+ "accent": "#e0604a",
+ "phone": "(405) 754-9525",
+ "address": "Oklahoma City, OK",
+ "headline": "Blasian flavors, served from the truck.",
+ "sub": "Black-Asian fusion food from an Oklahoma City food truck, at events around the metro.",
+ "cta": "Call to book the truck",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Blasian cuisine",
+   "Black and Asian flavors, together."
+  ],
+  [
+   "Events",
+   "Book the truck for your event."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Find us"
+}

@@ -1,0 +1,42 @@
+{
+ "name": "AJ's Landscaping",
+ "logo": "AJ's <span>Landscaping</span>",
+ "tagline": "Landscaping in Moore",
+ "accent": "#7ac24a",
+ "phone": "(405) 476-2117",
+ "address": "605 Crestmoor Dr, Moore, OK 73160",
+ "headline": "Landscaping, sod and tree work in Moore.",
+ "sub": "Landscaping, lawn maintenance, sod and tree service around Moore.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Landscaping",
+   "Beds and yard projects."
+  ],
+  [
+   "Lawn maintenance",
+   "Regular mowing and upkeep."
+  ],
+  [
+   "Sod",
+   "New sod laid."
+  ],
+  [
+   "Tree service",
+   "Trimming and removal."
+  ]
+ ],
+ "hours": [
+  [
+   "Mon – Sat",
+   "Open 24 hours"
+  ],
+  [
+   "Sun",
+   "Closed"
+  ]
+ ],
+ "quote": ""
+}

@@ -1,0 +1,42 @@
+{
+ "name": "ReNew'd Painting and Remodeling",
+ "logo": "ReNew'd <span>Painting</span>",
+ "tagline": "Painting in Oklahoma City",
+ "accent": "#4ac27a",
+ "phone": "(405) 479-9711",
+ "address": "517 N Rhode Island Ave, Oklahoma City, OK 73117",
+ "headline": "Fresh paint and remodels, done right.",
+ "sub": "Residential and commercial painting, drywall, flooring and remodels in Oklahoma City.",
+ "cta": "Call for an estimate",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Residential painting",
+   "Interiors and exteriors."
+  ],
+  [
+   "Commercial painting",
+   "Commercial spaces painted."
+  ],
+  [
+   "Drywall",
+   "Patched and finished."
+  ],
+  [
+   "Flooring",
+   "New floors installed."
+  ],
+  [
+   "Remodels",
+   "Rooms updated."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": ""
+}

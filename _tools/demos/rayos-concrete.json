@@ -1,0 +1,43 @@
+{
+ "name": "Rayos Concrete",
+ "logo": "Rayos <span>Concrete</span>",
+ "tagline": "Concrete in Oklahoma City",
+ "accent": "#e0a04a",
+ "phone": "(405) 926-0209",
+ "address": "Oklahoma City, OK 73129",
+ "headline": "Foundations, driveways and flatwork, poured right.",
+ "sub": "Residential and commercial concrete across Oklahoma City and Norman.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "New home foundations",
+   "Foundations for new builds."
+  ],
+  [
+   "Driveways",
+   "New driveways and approaches."
+  ],
+  [
+   "Sidewalks",
+   "ADA and residential sidewalks."
+  ],
+  [
+   "Retaining walls",
+   "Walls built to hold the grade."
+  ],
+  [
+   "Pool decks",
+   "Concrete decks around pools."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}

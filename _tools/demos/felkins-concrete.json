@@ -1,0 +1,43 @@
+{
+ "name": "Felkins Concrete",
+ "logo": "Felkins <span>Concrete</span>",
+ "tagline": "Concrete around Norman",
+ "accent": "#c2a04a",
+ "phone": "(405) 496-8105",
+ "address": "Noble, OK",
+ "headline": "Driveways, flatwork and foundations around Norman.",
+ "sub": "Concrete paving, driveways, sidewalks, patios and foundations from Noble to Norman.",
+ "cta": "Call for a quote",
+ "rating": "",
+ "svc_title": "Services",
+ "services": [
+  [
+   "Driveways & sidewalks",
+   "Poured and finished."
+  ],
+  [
+   "Flatwork",
+   "Slabs and pads."
+  ],
+  [
+   "Foundations",
+   "Solid starts for new builds."
+  ],
+  [
+   "Patios",
+   "Outdoor concrete spaces."
+  ],
+  [
+   "Concrete paving",
+   "Larger paved areas."
+  ]
+ ],
+ "hours": [
+  [
+   "Call for hours",
+   ""
+  ]
+ ],
+ "quote": "",
+ "visit_title": "Service area"
+}
