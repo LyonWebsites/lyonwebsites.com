@@ -4,7 +4,7 @@
  "tagline": "Painting & drywall in Midwest City",
  "accent": "#e04a5a",
  "phone": "(405) 593-9603",
- "address": "9713 Willow Wind Dr, Midwest City, OK 73130",
+ "address": "Midwest City, OK",
  "headline": "Painting and drywall, dun right.",
  "sub": "Interior and exterior painting, drywall, texture and stucco from Midwest City.",
  "cta": "Call for an estimate",
@@ -38,5 +38,6 @@
    "8:00 AM – 5:00 PM"
   ]
  ],
- "quote": ""
+ "quote": "",
+ "visit_title": "Service area"
 }
