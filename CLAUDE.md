@@ -61,3 +61,11 @@ Record what you checked in notes. A dead/expired domain = has_website=expired (g
 - Generator: `python3 _tools/demo.py _tools/demos/<slug>.json demo/<slug>`.
   Optional keys: `visit_title` (e.g. "Service area"), `nostars` (true for ratings below 5.0).
   Directions/Maps buttons auto-hide when the address has no street number.
+
+## Email source quality (added 2026-12-29 after 5 of 27 bounced)
+- Dec 29 batch: 5 of 27 (19%) hard-bounced. 4 of the 5 came from YellowPages listings with no recent reviews
+  (plus 1 from the City of OKC vendor list). Emails from the OU food-truck list (FY27) and active OKC vendor-list
+  entries delivered fine.
+- Don't send to an address whose only source is an old directory listing (YellowPages/Superpages) unless the
+  business shows activity within ~12 months (recent reviews, posts, permits). Aim for bounces under 3%.
+- After a batch with 2 or more bounces, the next batch should be smaller, not bigger.
